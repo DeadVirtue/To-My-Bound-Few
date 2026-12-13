@@ -13,7 +13,7 @@
   display: flex;
   gap: 20px;
   font-family: 'MaturaMTSC', Matura MT Script Capitals, cursive;
-  font-size: 20px;
+  font-size: 2rem;
   width: 90%;
   font-weight: bold;
   color: #dadada;
@@ -79,12 +79,12 @@ p.friend-desc {
 
 .nomore-page .card-content {
   display: flex;
-  gap: 20px;
   font-family: 'Sigil Sans', 'MaturaMTSC', cursive, Matura MT Script Capitals;
   /* MaturaMTSC is a fallback for numbers and uppercase letters, along with cursive if Sigil Sans isn't available */
-  font-size: 1rem;
+  font-size: 1.2rem;
   width: 90%;
   font-weight: bold;
+  padding: 10px 0px;
 }
 
 .nomore-page .friend-name {
@@ -93,6 +93,7 @@ p.friend-desc {
   border: 4px solid darkmagenta;
   padding: 10px 20px;
   font-family: 'Sigil Sans';
+  font-size: 2rem;
 }
 
 .nomore-page .friend-image {
@@ -104,9 +105,12 @@ p.friend-desc {
   border: 5px outset darkmagenta;
 }
 
+.nomore-page .friend-desc {
+  padding: 10px;
+}
+
 .nomore-page .friend-desc li {
-  margin-left: 10px;
-  margin-right: 5px;
+  margin-left: 10%;
 }
 
 .nomore-page .friend-gallery {
@@ -117,7 +121,6 @@ p.friend-desc {
   max-height: 520px;
   border: 5px double darkmagenta;
   padding: 5px;
-  gap: 1px;
 }
 
 /* Adan section */
@@ -133,7 +136,7 @@ p.friend-desc {
 
 .adan-page .friend-name {
   font-family: 'Saiyan Sans';
-  font-size: 65px;
+  font-size: 5rem;
   color: red;
   background-color: #AA2020;
   padding: 15px;
@@ -142,7 +145,7 @@ p.friend-desc {
 
 .adan-page .friend-desc {
   font-family: 'manga-bold';
-  font-size: 20px;
+  font-size: 1.25rem;
 }
 
 .adan-page .friend-gallery {
@@ -180,7 +183,7 @@ p.friend-desc {
 
 .latravion-page .friend-name {
   font-family: 'Happy';
-  font-size: 65px;
+  font-size: 5rem;
   color: #FF1111;
   background-color: #250000;
   padding: 15px;
@@ -189,7 +192,7 @@ p.friend-desc {
 
 .latravion-page .friend-desc {
   font-family: 'ascend';
-  font-size: 20px;
+  font-size: 2rem;
   color: red;
 }
 
@@ -225,7 +228,34 @@ p.friend-desc {
 }
 
 /* jarrad section */
+.jarrad-page .friend {
+  padding: 10px;
+  border: 11px ridge darkgreen;
+  border-radius: 15px;
+  background-color: #0b3500;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
 
+.jarrad-page .friend-name {
+  color: rgb(15, 153, 0);
+  font-size: 5rem;
+  background-color: #250000;
+  padding: 15px;
+  border: 10px ridge darkgreen;
+}
+
+.jarrad-page .card-content {
+  display: flex;
+  gap: 20px;
+  font-family: sans-serif;
+  font-size: 2rem;
+  width: 90%;
+  font-weight: bold;
+  color: green;
+  text-shadow: 2px 2px 2px black;
+}
 
 /* Custom fonts */
 @font-face {

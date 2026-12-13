@@ -54,6 +54,7 @@ a {
   border-top: 8px groove rgb(197, 118, 0);
   padding: 2%;
   min-height: 300px;
+  margin-top: 15px;
 }
 
 /* Default link styles for footer */
